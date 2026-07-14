@@ -164,6 +164,16 @@ The dataset is a fictional simulation created by IBM data scientists, designed f
 
 ---
 
+## Contributors
+
+This was a refactored version of the MsBA group assignment for BAA5083 Advanced Business Analytics and Visualisation, Sunway University
+
+- Wai Yan Moe
+- Ameiyrul Hassan bin Ashruff Hassan
+- Yew Yen Bin
+
+---
+
 ## Licence
 
 This project is licensed under the [MIT Licence](LICENSE).
